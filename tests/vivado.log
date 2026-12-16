@@ -1,0 +1,53 @@
+#-----------------------------------------------------------
+# Vivado v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:34:34 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Wed Dec 16 12:26:36 2026
+# Process ID         : 1727842
+# Current directory  : /home/cdsllab/23BECF84_Wintern/IITBBS26_Winternship_23BECF84
+# Command line       : vivado
+# Log file           : /home/cdsllab/23BECF84_Wintern/IITBBS26_Winternship_23BECF84/vivado.log
+# Journal file       : /home/cdsllab/23BECF84_Wintern/IITBBS26_Winternship_23BECF84/vivado.jou
+# Running On         : cdsl19.cdsl.iitbbs.ac.in
+# Platform           : unknown
+# Operating System   : unknown
+# Processor Detail   : Intel(R) Core(TM) i7-14700
+# CPU Frequency      : 800.000 MHz
+# CPU Physical cores : 20
+# CPU Logical cores  : 28
+# Host memory        : 33107 MB
+# Swap memory        : 42949 MB
+# Total Virtual      : 76057 MB
+# Available Virtual  : 70929 MB
+#-----------------------------------------------------------
+start_gui
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu208ld:part0:2.0 available at /cad/xilinx/Vivado/2024.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu208ld/production/2.0/board.xml as part xczu58dr-fsvg1517-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216ld:part0:2.0 available at /cad/xilinx/Vivado/2024.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu216ld/production/2.0/board.xml as part xczu59dr-ffvf1760-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu670ld:part0:1.0 available at /cad/xilinx/Vivado/2024.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu670ld/1.0/board.xml as part xczu57dr-fsve1156-2-i specified in board_part file is either invalid or not available
+open_project /home/cdsllab/23BECF84_Wintern/IITBBS26_Winternship_23BECF84/project_1/project_1.xpr
+INFO: [filemgmt 56-3] Default IP Output Path : Could not find the directory '/home/cdsllab/23BECF84_Wintern/IITBBS26_Winternship_23BECF84/project_1/project_1.gen/sources_1'.
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/cad/xilinx/Vivado/2024.2/data/ip'.
+file exists $filelist
+can't read "filelist": no such variable
+set repo /home/cdsllab/23BECF84_Wintern/IITBBS26_Winternship_23BECF84/
+/home/cdsllab/23BECF84_Wintern/IITBBS26_Winternship_23BECF84/
+set repo /home/cdsllab/23BECF84_Wintern/IITBBS26_Winternship_23BECF84
+/home/cdsllab/23BECF84_Wintern/IITBBS26_Winternship_23BECF84
+set repo "/home/cdsllab/23BECF84_Wintern/IITBBS26_Winternship_23BECF84"
+/home/cdsllab/23BECF84_Wintern/IITBBS26_Winternship_23BECF84
+set filelist "$repo/synth/neumann_soc_synth.f"
+/home/cdsllab/23BECF84_Wintern/IITBBS26_Winternship_23BECF84/synth/neumann_soc_synth.f
+file exists $filelist
+1
+set fp [open $filelist r]
+file190
+set incdirs {}
+set defines {}
+set rtl_files {}
+exit
+INFO: [Common 17-206] Exiting Vivado at Wed Dec 16 12:35:29 2026...

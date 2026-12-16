@@ -1,0 +1,35 @@
+#-----------------------------------------------------------
+# Vivado v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:34:34 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Wed Dec 16 12:18:29 2026
+# Process ID         : 1726144
+# Current directory  : /home/cdsllab/23BECF84_Wintern/IITBBS26_Winternship_23BECF84/rtl
+# Command line       : vivado
+# Log file           : /home/cdsllab/23BECF84_Wintern/IITBBS26_Winternship_23BECF84/rtl/vivado.log
+# Journal file       : /home/cdsllab/23BECF84_Wintern/IITBBS26_Winternship_23BECF84/rtl/vivado.jou
+# Running On         : cdsl19.cdsl.iitbbs.ac.in
+# Platform           : unknown
+# Operating System   : unknown
+# Processor Detail   : Intel(R) Core(TM) i7-14700
+# CPU Frequency      : 800.000 MHz
+# CPU Physical cores : 20
+# CPU Logical cores  : 28
+# Host memory        : 33107 MB
+# Swap memory        : 42949 MB
+# Total Virtual      : 76057 MB
+# Available Virtual  : 70896 MB
+#-----------------------------------------------------------
+start_gui
+open_project /home/cdsllab/23BECF84_Wintern/IITBBS26_Winternship_23BECF84/Vivado_Lint/Vivado_Lint.xpr
+update_compile_order -fileset sources_1
+close_project
+create_project project_1 /home/cdsllab/23BECF84_Wintern/IITBBS26_Winternship_23BECF84/project_1 -part xc7vx485tffg1157-1
+file exists /home/cdsllab/23BECF84_Wintern/IITBBS26_Winternship_23BECF84/
+set repo /home/cdsllab/23BECF84_Wintern/IITBBS26_Winternship_23BECF84/
+set filelist "$repo/synth/neumann_soc_synth.f"
+file exists $filelist
+set repo /home/cdsllab/23BECF84_Wintern/IITBBS26_Winternship_23BECF84
+set filelist "$repo/synth/neumann_soc_synth.f"
+file exists $filelist
