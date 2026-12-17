@@ -1,3 +1,6 @@
 [submodule "rtl/neumann"]
 	path = rtl/neumann
 	url = https://github.com/biswajeet-g/neumann
+[submodule "Linting/SpyGlass_Lint/neumann"]
+	path = Linting/SpyGlass_Lint/neumann
+	url = https://github.com/GirijaMishra8077/neumann.git
